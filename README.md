@@ -9,8 +9,8 @@ directamente con la cadena de bloques.
 - **Descargarla:** `rescate.html` de la [última versión](https://github.com/Blockchain-Networks-IO/rescate/releases/latest).
   Guárdala junto a la copia de tu frase de recuperación.
 
-Versión del 2026-11-20 (código 904b29ed09d8).
-SHA-256 de `rescate.html`: `02bfbb71eb369c405aee1f855d193d699852682098750d36ec84cbf6af851d2c`
+Versión del 2026-12-01 (código 4e588103bc30).
+SHA-256 de `rescate.html`: `be61a53edab8fd1c61b8adae7b83710c5b64d1b133b37456e8c5f348ee816e1e`
 
 ## ¿Cuándo la necesitas?
 
